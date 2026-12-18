@@ -1,14 +1,24 @@
 <div align="center">
 
-# 🛍️ Myntra Sales & Product Analytics Dashboard
+<img src="files/Assets/Logo.png" alt="SkyRoutes Airlines Logo" width="120">
 
-### 📊 Sales Overview • Product Analysis • Brand Performance • Inventory Insights
+# SkyRoutes Airlines
 
-<img src="https://img.shields.io/badge/POWER_BI-Interactive_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-<img src="https://img.shields.io/badge/RETAIL-Analytics-6C2EB9?style=for-the-badge">
-<img src="https://img.shields.io/badge/REPORT-2_Pages-287A68?style=for-the-badge">
+## Route Profitability Analysis & Dashboard
 
-**📦 Retail Data → 📈 Business KPIs → 🧩 Product Insights → 💡 Better Decisions**
+*Flight Operations and Revenue Analytics · January – December 2026*
+
+<br>
+
+![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-Analysis-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Flights](https://img.shields.io/badge/Flights_Analysed-360-1F3A8A?style=flat-square)
+![Routes](https://img.shields.io/badge/Routes-15-0078D4?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Completed-2E7D32?style=flat-square)
+
+<br>
+
+**Flight Data → SQL Analysis → Route KPIs → Better Route Decisions**
 
 </div>
 
@@ -16,54 +26,35 @@
 
 ## ✨ Project Overview
 
-The **Myntra Dashboard** is a two-page Power BI report created to explore retail sales performance and product-level insights. It brings important business metrics into one interactive report, helping users review orders, revenue, brand performance, category demand, inventory distribution, order status, and city-tier performance.
+The **SkyRoutes Route Profitability Dashboard** is a data analytics project that studies **360 flights from January to December 2026** across 15 domestic and international routes. Flight data is loaded into **MySQL**, analysed with SQL queries, and then presented in an interactive **Power BI** dashboard so airline managers can quickly see which routes earn money, which lose it, and why.
 
-The report is organized into two main pages:
+The project is organized into three parts:
 
-- 📊 **Sales Overview:** Total orders, revenue, delivered percentage, average order value, city-tier distribution, category-wise orders, and brand-wise orders.
-- 🧩 **Product Analysis:** Product distribution, size-wise inventory, brand revenue, top products, order status, and city-tier revenue.
+- 🗄️ **SQL Analysis:** Seven business queries covering route frequency, profit, occupancy, monthly trend, domestic vs international and revenue per minute.
+- 📊 **Power BI Dashboard:** One interactive page with KPI cards, charts, a route map and filters.
+- 📝 **Insights File:** A short written summary of the main findings.
 
-> 💡 **Main Power BI File:** `Myntra_dashboard.pbix`
+> 💡 **Main Power BI File:** `RouteProfitDashboard.pbix`
 
 ---
 
 ## 🖼️ Dashboard Preview
 
-### 📊 Page 1: Sales Overview
-
 <p align="center">
-<img src="Output%20images/Sales_Overview.png" alt="Myntra Sales Overview Dashboard" width="100%">
+<img src="Output/Output.png" alt="SkyRoutes Route Profitability Dashboard" width="100%">
 </p>
 
-This page provides a high-level view of sales and order performance through KPI cards and interactive visuals.
+A single-page view of route performance through KPI cards and interactive visuals.
 
 **Key elements:**
-- 🛒 **Total Orders:** 1,78,046
-- 💰 **Total Revenue:** ₹117.61 Cr
-- 🚚 **Delivered %:** 25.0%
-- 🧾 **Average Order Value:** ₹6,606
-- 🏙️ Orders by City Tier
-- 🏷️ Orders by Category
-- ⭐ Orders by Brand
-- 🎛️ Brand, Category, and City Tier slicers
-
-### 🧩 Page 2: Product Analysis
-
-<p align="center">
-<img src="Output%20images/Product_Analysis.png" alt="Myntra Product Analysis Dashboard" width="100%">
-</p>
-
-This page focuses on the product mix, inventory quantities, revenue contribution, and order-status distribution.
-
-**Key elements:**
-- 🧺 Product Distribution by category
-- 📏 Size-Wise Inventory
-- 🏆 Brand Performance by Revenue
-- 📋 Top Products by Revenue
-- 📦 Order Status Distribution
-- 🏙️ City Tier Analysis
-- 🔢 **Total Products:** 2,500
-- 🛒 **Total Orders:** 1,78,046
+- 🔢 KPI cards for Total Flights, Revenue, Cost, Net Profit and Seats Sold
+- 📊 Bar chart for the Top 10 most profitable routes
+- 📈 Line chart for the monthly profit trend
+- 🗺️ Route map of origin airports
+- 🎯 Gauge for seat occupancy (seats sold vs available)
+- 📉 Stacked column chart for cost vs revenue per route
+- 🎛️ Slicers for AircraftType, Month and RouteCode
+- 📝 Key Insights bar at the bottom
 
 ---
 
@@ -71,55 +62,100 @@ This page focuses on the product mix, inventory quantities, revenue contribution
 
 | Metric / Visual | What it shows |
 |---|---|
-| 🛒 **Total Orders** | Overall number of orders represented in the report |
-| 💰 **Total Revenue** | Revenue generated, displayed in crore (Cr) |
-| 🚚 **Delivered %** | Share of orders marked as delivered |
-| 🧾 **Average Order Value** | Average revenue value per order |
-| 🏙️ **Orders by City Tier** | Order distribution across Tier 1, Tier 2, and Tier 3 cities |
-| 🏷️ **Orders by Category** | Comparison of order volume across product categories |
-| ⭐ **Orders by Brand** | Brand-wise order comparison |
-| 📏 **Size-Wise Inventory** | Inventory quantity grouped by product size |
-| 🏆 **Brand Performance** | Revenue comparison across brands |
-| 📦 **Order Status Distribution** | Split of cancelled, shipped, returned, and delivered orders |
+| ✈️ **Total Flights** | 360 flights operated in 2026 |
+| 💰 **Total Revenue** | ₹922.12M earned across all routes |
+| 💸 **Total Cost** | ₹867.57M spent on operations |
+| 📈 **Net Profit** | ₹54.55M (Revenue − Operational Cost) |
+| 💺 **Seats Sold** | 59,332 of 74,818 seats, an occupancy of 79.3% |
+| 🏆 **Top Routes** | BOM-DXB (₹44.15M) and BOM-SIN (₹32.39M) |
+| ⚠️ **Loss-making Routes** | BOM-LHR and MAA-CCU |
+| 📅 **Monthly Trend** | Peak in May (₹21.78M); losses in July, August and December |
 
-### 🔍 Highlights from the Report
+*Interactive selections may change the displayed results.*
 
-- 💰 The Sales Overview page displays total revenue of **₹117.61 Cr**.
-- 🛒 The report shows **1,78,046 total orders**.
-- 🧾 The displayed average order value is **₹6,606**.
-- 🏙️ Tier 2 cities contribute the largest share of orders in the city-tier visual.
-- 🧒 **Kids Wear** is the highest category by orders in the displayed category chart.
-- ⭐ **Nike** leads the displayed brand order chart.
-- 📏 **M size** has the highest inventory quantity in the size-wise inventory visual.
-- 📈 Nike has the highest displayed brand revenue in the Brand Performance chart.
+---
 
-*These highlights describe the values and rankings visible in the supplied dashboard screenshots. Interactive selections may change the displayed results.*
+## 🔍 SQL Analysis
+
+All queries are in [`SkyRoutesAnalysis.sql`](SkyRoutesAnalysis.sql).
+
+| # | Business Question | Key Result |
+|---|---|---|
+| 1 | Top 10 most frequent routes | **BOM-DEL** leads with 40 flights, then BOM-DXB and DEL-CCU (34 each) |
+| 2 | Average revenue, cost and profit per route | **BOM-SIN** has the highest average profit per flight (₹1.54M) |
+| 3 | Routes with negative average profit | **BOM-LHR** (−₹9.02M) and **MAA-CCU** (−₹0.19M) |
+| 4 | Seat occupancy % per route | Best: **BOM-DXB** (85.14%). Lowest: **BOM-LHR** (60.62%) and **MAA-CCU** (61.13%) |
+| 5 | Monthly profit trend | Peak in **May**; losses in Jul, Aug and Dec |
+| 6 | Domestic vs International profitability | Domestic ₹51.34M vs International ₹3.22M |
+| 7 | Revenue per minute by route | **DEL-LHR** is highest at ₹24,787/min |
+
+```sql
+-- Routes where average profit is negative
+SELECT RouteCode,
+       AVG(Revenue - OperationalCost) AS avg_profit
+FROM flights
+GROUP BY RouteCode
+HAVING AVG(Revenue - OperationalCost) < 0;
+```
+
+---
+
+## 💡 Key Insights
+
+1. 💰 **Overall performance:** 360 flights earned ₹922.12M in revenue against ₹867.57M in cost, a net profit of **₹54.55M**.
+2. 🏆 **Best routes:** **BOM-DXB** and **BOM-SIN** are the most profitable overall, and BOM-SIN has the highest average profit per flight.
+3. ⚠️ **Loss-making routes:** **BOM-LHR** and **MAA-CCU** lose money, largely because of low seat occupancy (about 61%).
+4. 🛫 **High revenue, low profit:** **DEL-LHR** earns the most revenue per minute and has 83.50% occupancy, yet total profit is only ₹8.63M because widebody operating costs are very high.
+5. 🏠 **Domestic strength:** Domestic routes give **₹51.34M (94% of total profit)** from 233 flights, while 127 international flights give ₹3.22M.
+6. 📅 **Seasonality:** Profit peaks in **May** and **March**, while **July, August and December** are loss-making months.
+
+---
+
+## 🗃️ Data Model
+
+The project uses one source file loaded into a MySQL table named `flights`:
+
+| Column | Description |
+|---|---|
+| `FlightID` | Unique flight identifier |
+| `RouteCode` | Route in ORIGIN-DESTINATION format (e.g. BOM-DXB) |
+| `Origin` / `Destination` | Airport codes |
+| `FlightDate` | Date of the flight |
+| `FlightDurationMins` | Flight duration in minutes |
+| `AircraftType` | Aircraft used on the flight |
+| `SeatsAvailable` / `SeatsSold` | Seat capacity and seats sold |
+| `Revenue` | Revenue earned (₹) |
+| `OperationalCost` | Cost of operating the flight (₹) |
+
+**Derived metric:** `Profit = Revenue − OperationalCost`
 
 ---
 
 ## 🎛️ Filters & Interactivity
 
-The report includes slicers to explore the data from different perspectives:
-
-- 🏷️ **Brand:** Select one or more brands to focus on their performance.
-- 🧺 **Category:** Compare selected product categories.
-- 🏙️ **City Tier:** Analyze results across Tier 1, Tier 2, and Tier 3 cities.
-
-Use the page navigation on the left side to switch between **Page 1: Sales Overview** and **Page 2: Product Analysis**. Select chart segments or bars to explore how the other visuals respond to the current filter context.
+- 🎛️ **Slicers** to filter by Aircraft Type, Month and Route Code.
+- 🖱️ **Cross-filtering:** select a route, month or bar to see how every other visual responds.
+- 🗺️ **Map and charts** update together with the selected filters.
 
 ---
 
 ## 🎨 Dashboard Design
 
-The report uses a consistent retail-inspired visual style:
-
-- 🟣 Deep purple header and navigation panel
-- 🟪 Purple accents for selected navigation and KPI elements
-- 🟦 Blue, green, orange, and purple chart colours to distinguish metrics
+- 🔵 Dark navy header with the SkyRoutes logo
+- 🟦 Blue bars for revenue and profit, orange and red for cost
+- 🟢 Green line for the monthly trend
 - ⬜ Clean white visual containers on a light background
-- 📊 KPI cards and charts arranged for quick scanning
-- 🎛️ Sidebar slicers for convenient filtering
-- 🧭 Two-page navigation separating sales and product analysis
+- 🔢 Colour-coded KPI cards arranged for quick scanning
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| **MySQL** | Table creation, data loading and business queries |
+| **Microsoft Power BI** | Dashboard development and data visualization |
+| **CSV File** | Source data (`AirlineRoutesData.csv`) |
 
 ---
 
@@ -127,62 +163,51 @@ The report uses a consistent retail-inspired visual style:
 
 ### 💻 Requirements
 
+- MySQL (with `local_infile` enabled)
 - Microsoft Power BI Desktop
-- `Myntra_dashboard.pbix`
+- `RouteProfitDashboard.pbix`
 
 ### 🚀 Steps
 
-1. Open `Myntra_dashboard.pbix` in Power BI Desktop.
-2. Start on **Sales Overview** to review the main sales and order KPIs.
-3. Use Brand, Category, and City Tier slicers to filter the report.
-4. Compare orders by category, brand, and city tier.
-5. Select **Page 2** to explore product distribution and inventory.
-6. Review brand revenue, top products, order status, and city-tier analysis.
-7. Clear or change slicer selections to compare different segments.
-
----
-
-## 🎥 Project Overview Video
-
-Watch the project overview video for a guided look at the **Myntra Sales & Product Analytics Dashboard**, its two report pages, key metrics, filters, and visual insights.
-
-<div align="center">
-
-### ▶️ [Watch the Myntra Dashboard Project Overview](https://drive.google.com/file/d/1fVBURBVKJ2huH2DBrFnBdDZ-U7wBKPwP/view?usp=sharing)
-
-</div>
+1. Open `SkyRoutesAnalysis.sql`, update the CSV file path in the `LOAD DATA LOCAL INFILE` line, and run the script in MySQL.
+2. Review the query results for each business question.
+3. Open `RouteProfitDashboard.pbix` in Power BI Desktop.
+4. If asked, point the data source to `files/AirlineRoutesData.csv` and click **Refresh**.
+5. Use the slicers to filter by Aircraft Type, Month or Route Code.
+6. Select any bar, point or route to compare different groups.
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-📦 Myntra_dashboard
+📦 Practical_Project
 │
-├── 📊 Myntra_dashboard.pbix
+├── 📊 RouteProfitDashboard.pbix
+├── 🗄️ SkyRoutesAnalysis.sql
+├── 📝 RouteInsights.txt
 ├── 📄 README.md
-├── 📁 Assets
-├── 📁 Dataset
-├── 📁 Output
-└── 📁 Output images
-    ├── Sales_Overview.png
-    └── Product_Analysis.png
+├── 📁 files
+│   ├── AirlineRoutesData.csv
+│   └── 📁 Assets
+│       └── Logo.png
+└── 📁 Output
+    └── Output.png
 ```
 
 ---
 
 ## 🧠 Skills Demonstrated
 
+- 🗄️ SQL querying (aggregation, grouping, CASE, date functions)
 - 📊 Power BI dashboard development
-- 🧹 Data preparation and analysis
-- 💰 KPI creation and revenue reporting
-- 🛍️ Retail sales and product analytics
-- 🏷️ Brand and category performance analysis
-- 📏 Inventory and size-wise analysis
-- 🏙️ City-tier segmentation
-- 🎛️ Slicers and interactive report navigation
-- 🎨 Data visualization and dashboard layout
-- 💡 Communicating insights through business visuals
+- 🧩 Data loading and table design in MySQL
+- ✈️ Airline route and profitability analysis
+- 💺 Seat occupancy and revenue-per-minute analysis
+- 📅 Monthly trend analysis
+- 🎛️ Slicers and interactive reporting
+- 🎨 Dashboard design and layout
+- 💡 Communicating insights through visuals
 
 ---
 
@@ -194,9 +219,9 @@ Watch the project overview video for a guided look at the **Myntra Sales & Produ
 
 **B.Sc IT Student | Aspiring Data Analyst & AI/ML Engineer 🤖**
 
-`📊 Power BI` · `📈 Data Analytics` · `📗 Excel` · `🐍 Python`
+`🗄️ SQL` · `📊 Power BI` · `📈 Data Analytics` · `📗 Excel` · `🐍 Python`
 
-**Project File:** `Myntra_dashboard.pbix`
+**Project File:** `RouteProfitDashboard.pbix`
 
 </div>
 
@@ -204,8 +229,8 @@ Watch the project overview video for a guided look at the **Myntra Sales & Produ
 
 <div align="center">
 
-### 🛍️ Turn retail data into meaningful business insights. 🚀
+### ✈️ Turn flight data into smarter route decisions. 🚀
 
-**📊 Sales Overview • 🧩 Product Analysis • 💰 Revenue • 📦 Inventory**
+**💰 Revenue • 💸 Cost • 💺 Occupancy • 📅 Trends**
 
 </div>
