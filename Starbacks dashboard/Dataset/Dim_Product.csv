@@ -1,0 +1,13 @@
+Product_ID,Product_Name,Category,Subcategory,Temperature,Size,Unit_Price,Unit_Cost,Is_Seasonal
+PR01,Iced Brown Sugar Oatmilk Shaken Espresso,Beverage,Espresso,Iced,Grande,6.45,1.85,No
+PR02,Caramel Macchiato,Beverage,Espresso,Hot,Grande,5.95,1.7,No
+PR03,Iced Caramel Macchiato,Beverage,Espresso,Iced,Venti,6.65,1.9,No
+PR04,Caffe Latte,Beverage,Espresso,Hot,Grande,5.25,1.5,No
+PR05,Vanilla Sweet Cream Cold Brew,Beverage,Cold Brew,Iced,Grande,5.45,1.45,No
+PR06,Java Chip Frappuccino,Beverage,Frappuccino,Iced,Grande,6.25,2.05,No
+PR07,Matcha Green Tea Latte,Beverage,Teavana,Iced,Grande,5.85,1.8,No
+PR08,Pumpkin Spice Latte,Beverage,Espresso,Hot,Grande,6.75,2.1,Yes
+PR09,Peppermint Mocha,Beverage,Espresso,Hot,Grande,6.75,2.15,Yes
+PR10,Butter Croissant,Food,Bakery,Warm,Standard,3.95,1.35,No
+PR11,Bacon Gouda & Egg Sandwich,Food,Hot Breakfast,Warm,Standard,5.45,2.15,No
+PR12,Double Chocolate Brownie,Food,Bakery,Room Temp,Standard,3.75,1.25,No

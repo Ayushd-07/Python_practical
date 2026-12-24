@@ -1,0 +1,6 @@
+Store_ID,Store_Name,City,Country,Store_Type,Has_Drive_Thru
+ST01,Seattle Pike Place,Seattle,USA,Flagship / Commuter,No
+ST02,NYC Times Square,NYC,USA,High-Footfall Tourist,No
+ST03,Chicago Michigan Ave,Chicago,USA,Downtown Commuter,Yes
+ST04,LA Sunset Blvd,Los Angeles,USA,Drive-Thru & Suburban,Yes
+ST05,London Oxford Street,London,UK,High Street Retail,No
