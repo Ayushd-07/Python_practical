@@ -1,209 +1,335 @@
+<a id="top"></a>
+
+<div align="center">
+
+<img src="Assets/Logo.png" alt="Starbucks Logo" width="110">
+
 # ☕ Starbucks Store Performance Dashboard
 
-### 📊 Sales • 🥤 Products • ⏱️ Operations • 🎁 Loyalty
+### 📊 Sales &nbsp;•&nbsp; 🥤 Products &nbsp;•&nbsp; ⏱️ Operations &nbsp;•&nbsp; 🎁 Loyalty
 
-**☕ Store Data → 🧮 DAX KPIs → 📈 Visual Insights → 💡 Better Decisions**
+<br>
+
+<img src="https://img.shields.io/badge/POWER_BI-Interactive_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+<img src="https://img.shields.io/badge/DAX-Measures-00704A?style=for-the-badge">
+<img src="https://img.shields.io/badge/DATA_MODEL-Star_Schema-1E3932?style=for-the-badge">
+<img src="https://img.shields.io/badge/REPORT-3_Pages-0078D4?style=for-the-badge">
+<img src="https://img.shields.io/badge/STATUS-Completed-2E7D32?style=for-the-badge">
+
+<br><br>
+
+**`☕ Store Data` ➜ `🧮 DAX KPIs` ➜ `📈 Visual Insights` ➜ `💡 Better Decisions`**
+
+</div>
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
 
 ## ✨ Project Overview
 
-The **Starbucks Store Performance Dashboard** is a three-page Power BI report created to explore sales, product mix, service speed, waste, and loyalty behavior in one interactive report. It brings together revenue, margin, operational speed, and customer satisfaction records so managers can spot top performers, control waste, and improve service speed.
+The **Starbucks Store Performance Dashboard** is a three-page **Power BI** report that brings together store sales, product mix, service speed, waste, and loyalty behavior into one interactive decision-support tool.
 
-The report is organized into three main pages:
+It helps managers quickly see **where revenue comes from, what drives margin, where inventory leaks, and how efficiently stores serve customers.**
 
-* 📊 **Store Performance Overview:** Revenue, gross profit, order volume, city performance, monthly trends, and channel split.
+<br>
 
-* 🥤 **Product & Beverage Analytics:** Category mix, top-selling products, hot vs. iced split, food attachment, and inventory waste.
+| 💰 Total Revenue | 📈 Gross Margin | 🏙️ Top Store | 📱 Top Channel |
+|:---:|:---:|:---:|:---:|
+| **$186,130** | **69.2%** | **Seattle** (`26.7%`) | **Mobile App** (`39.9%`) |
 
-* 🏪 **Store Operations & Loyalty:** Drive-thru and walk-in service speed vs. targets, CSAT rating, peak shift analysis, and rewards activity.
+| ☕ Top Category | 🎁 Rewards Members | ⭐ CSAT Rating | 🥐 Food Attachment |
+|:---:|:---:|:---:|:---:|
+| **Espresso** (`61.7%`) | **65.0%** of orders | **4.7 / 5** | **18.0%** upsell chance |
+
+<br>
 
 > 💡 **Main Power BI File:** `Starbucks_Dashboard.pbix`
 
+</div>
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
+
 ## 🖼️ Dashboard Preview
 
-### 📊 Page 1: Store Performance Overview
+### 📊 Page 1 &nbsp;|&nbsp; Store Performance Overview
 
-A high-level view of overall sales performance across stores, cities, and order channels.
+<br>
 
-**Key elements:**
+<img src="Output/Page%20-%201.png" alt="Starbucks Store Performance Overview" width="100%">
 
-* 🔢 KPI cards for Total Orders, Total Revenue (`$186,130`), Gross Profit (`69.2%` margin), and Avg Order Value
+<br><br>
 
-* 📊 Column chart for revenue by city (Seattle leads at `$49,615` / `26.7%`)
+*A high-level view of overall sales performance across stores, cities, and order channels.*
 
-* 📈 Line chart for monthly revenue vs. gross profit trend
+</div>
 
-* 🍩 Donut chart for revenue share by order channel (Mobile App leads at `39.9%`)
+<br>
 
-* 📋 City-level detail table
+- 🔢 **KPI Cards:** Total Orders, Total Revenue (`$186,130`), Gross Profit (`69.2%` margin), and Avg Order Value
+- 📊 **Charts:** Revenue by city (Seattle leads at `$49,615`), monthly revenue vs. gross profit trend, and order channel split (Mobile App leads at `39.9%`)
+- 📋 **Detail Table:** City-level revenue, gross profit, and order volume
+- 🎛️ **Slicers:** Date, City, Customer Type, and Order Channel
 
-* 🎛️ Slicers for Date, City, Customer Type, and Order Channel
+<br><br>
 
-### 🥤 Page 2: Product & Beverage Analytics
+<div align="center">
 
-Focuses on what sells, what drives margin, and where inventory waste occurs.
+### 🥤 Page 2 &nbsp;|&nbsp; Product & Beverage Analytics
 
-**Key elements:**
+<br>
 
-* 🔢 KPI cards for Beverage Sales, Top Product, Food Attachment (`18.0%`), and Waste % of COGS (`20.7%`)
+<img src="Output/Page%20-%202.png" alt="Product and Beverage Analytics" width="100%">
 
-* 📊 Bar and column charts for subcategory revenue (Espresso: `$114,844` / `61.7%`) and top products
+<br><br>
 
-* 🍩 Donut chart for Hot vs. Iced split (Iced items drive `54.9%` of revenue)
+*Focuses on what sells best, what drives margin, and where inventory waste occurs.*
 
-* 📋 Product revenue and gross margin % table
+</div>
 
-* 🎛️ Slicers for Category, Temperature, Size, and Customer Type
+<br>
 
-### 🏪 Page 3: Store Operations & Loyalty
+- 🔢 **KPI Cards:** Beverage Sales, Top Product, Food Attachment (`18.0%`), and Waste % of COGS (`20.7%`)
+- 📊 **Charts:** Revenue by subcategory (Espresso: `$114,844`), top products by orders, and Hot vs. Iced split (Iced drives `54.9%`)
+- 📋 **Detail Table:** Product revenue and gross margin %
+- 🎛️ **Slicers:** Category, Temperature, Size, and Customer Type
 
-Monitors service speed against targets, customer satisfaction, and loyalty member activity.
+<br><br>
 
-**Key elements:**
+<div align="center">
 
-* ⏱️ Service cards for Drive-Thru (`150s` target) and Walk-In (`90s` target)
+### 🏪 Page 3 &nbsp;|&nbsp; Store Operations & Loyalty
 
-* 🔢 KPI cards for CSAT Rating (`4.7 / 5`), Rewards Member Share (`65.0%`), and Peak Hourly Orders
+<br>
 
-* 📊 Charts for revenue by shift & city (Morning Peak: `45.9%`) and loyalty stars earned vs. redeemed
+<img src="Output/Page%20-%203.png" alt="Store Operations and Loyalty" width="100%">
 
-* 📋 Store-level detail table
+<br><br>
 
-* 🎛️ Slicers for Store, Shift, and Loyalty Tier
+*Monitors service speed against targets, customer satisfaction, and rewards activity.*
 
-## 📌 Key Metrics & Analysis
+</div>
 
-| Metric / Visual | What it shows | 
-| ----- | ----- | 
-| 💰 **Total Revenue** | `$186,130` total sales across stores, channels, and products | 
-| 📈 **Gross Margin %** | `69.2%` gross profit as a share of total revenue | 
-| 🏙️ **Top Store** | Seattle leading with `$49,615` (`26.7%` of revenue) | 
-| 📱 **Top Channel** | Mobile App generating `39.9%` of all sales | 
-| ☕ **Top Category** | Espresso driving `$114,844` (`61.7%` of revenue) | 
-| 🥐 **Food Attachment** | `18.0%` of orders include food (key upsell opportunity) | 
-| 🗑️ **Waste % of COGS** | `20.7%` wasted inventory, led by bakery (`$6,101`) | 
-| ⭐ **CSAT Rating** | `4.7 / 5` overall customer satisfaction score | 
-| 🎁 **Rewards Members** | `65.0%` of all orders placed by loyalty members | 
+<br>
 
-*Interactive selections may change the displayed results.*
+- ⏱️ **Service Cards:** Drive-Thru (`150s` target) and Walk-In (`90s` target)
+- 🔢 **KPI Cards:** CSAT Rating (`4.7 / 5`), Rewards Member Share (`65.0%`), and Peak Hourly Orders
+- 📊 **Charts:** Revenue by shift & city (Morning Peak: `45.9%`) and loyalty stars earned vs. redeemed
+- 📋 **Detail Table:** Store-level revenue, CSAT, member %, and speed
+- 🎛️ **Slicers:** Store, Shift, and Loyalty Tier
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
+
+## 📌 Key Metrics & Insights
+
+<br>
+
+| Metric | Value / Finding | What It Shows |
+|:---|:---:|:---|
+| 💰 **Total Revenue** | `$186,130` | Total sales across stores, channels, and products |
+| 📈 **Gross Margin %** | `69.2%` | Healthy profitability across the product mix |
+| 🏙️ **Top Store** | Seattle (`26.7%`) | Highest revenue store at `$49,615` |
+| 📱 **Top Channel** | Mobile App (`39.9%`) | Primary ordering channel and growth lever |
+| ☕ **Top Category** | Espresso (`61.7%`) | Core revenue driver earning `$114,844` |
+| 🥐 **Food Attachment** | `18.0%` | Strong opportunity for food & beverage bundles |
+| 🗑️ **Waste % of COGS** | `20.7%` | Cost leakage led by bakery items (`$6,101`) |
+| ⭐ **CSAT Rating** | `4.7 / 5` | Consistently strong customer satisfaction |
+| 🎁 **Rewards Members** | `65.0%` | Majority of orders placed by loyalty members |
+
+</div>
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
 
 ## 🗃️ Data Model
 
-The report is built on a **Star Schema** connecting two fact tables, four dimension tables, and a centralized measure table:
+The report is built on a **Star Schema** connecting two fact tables, four dimension tables, and a centralized measure table.
 
-| Table | Type | Purpose | 
-| ----- | ----- | ----- | 
-| `Fact_Sales` | Fact | Orders, order channel, shift, service time (sec), and CSAT score | 
-| `Fact_Waste_Inventory` | Fact | Wasted inventory records by product | 
-| `Dim_Store` | Dimension | Store name and city | 
-| `Dim_Product` | Dimension | Product, category, subcategory, size, and temperature | 
-| `Dim_Customer` | Dimension | Customer type and loyalty tier | 
-| `Dim_Date` | Dimension | Date and month attributes | 
-| `Measure Table` | Measures | Centralized DAX measures used across all pages | 
+<br>
 
-Tables are connected through relationships, so slicers and chart selections update every visual on the page consistently.
+| Table | Type | Purpose |
+|:---|:---:|:---|
+| `Fact_Sales` | ⭐ Fact | Orders, order channel, shift, service time (sec), and CSAT score |
+| `Fact_Waste_Inventory` | ⭐ Fact | Wasted inventory records by product |
+| `Dim_Store` | 🔷 Dimension | Store name and city |
+| `Dim_Product` | 🔷 Dimension | Product, category, subcategory, size, and temperature |
+| `Dim_Customer` | 🔷 Dimension | Customer type and loyalty tier |
+| `Dim_Date` | 🔷 Dimension | Date and month attributes |
+| `Measure Table` | 🧮 Measures | Centralized DAX measures used across all pages |
 
-## 🎛️ Filters & Interactivity
+</div>
 
-* 🎛️ **Slicers** tailored to each page (Date, City, Channel, Category, Temperature, Size, Store, Shift, Loyalty Tier).
+<br>
 
-* 🧭 **Page navigator** to switch smoothly between Overview, Products, and Operations.
+---
 
-* 🖱️ **Cross-filtering:** select a bar, slice, or row to see how other visuals respond instantly.
+<br>
 
-* 📋 **Dynamic tables** that recalculate with every filter selection.
+<div align="center">
 
-## 🎨 Dashboard Design
+## 🎛️ Interactivity & Design
 
-* 🟢 Starbucks green accents on a warm cream background
+<br>
 
-* ⬜ Clean white visual containers for readability
+<table>
+<tr>
+<td width="50%" valign="top">
 
-* ☕ Consistent branded sidebar, filters, and KPI cards across all pages
+### 🖱️ Interactivity
 
-* 💡 Dedicated Key Insights panel summarizing takeaways on each page
+- 🎛️ Page-specific slicers for deep filtering
+- 🧭 Clean page navigator across all 3 views
+- 🔗 Instant cross-filtering between visuals
+- 📋 Dynamic detail tables that update live
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 Design
+
+- 🟢 Starbucks green accents on warm cream
+- ⬜ Clean white visual containers
+- ☕ Consistent branded sidebar & KPI cards
+- 💡 Key Insights panel on every page
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
 
 ## 🛠️ Tools & Technologies
 
-| Tool | Purpose | 
-| ----- | ----- | 
-| **Microsoft Power BI** | Dashboard development and data visualization | 
-| **Power Query** | Data import and cleaning | 
-| **DAX** | Measures and KPI calculations | 
-| **Star Schema** | Relational data modeling | 
-| **CSV Files** | Source data | 
+<br>
+
+| Tool | Purpose |
+|:---|:---|
+| 📊 **Microsoft Power BI** | Dashboard development & visualization |
+| 🔄 **Power Query** | Data import & transformation |
+| 🧮 **DAX** | Measures & KPI calculations |
+| 🧩 **Star Schema** | Relational data modeling |
+| 📄 **CSV Files** | Source datasets |
+
+</div>
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
 
 ## ▶️ How to Use
 
-### 💻 Requirements
+</div>
 
-* Microsoft Power BI Desktop
+<br>
 
-* `Starbucks_Dashboard.pbix`
+**💻 Requirements:** Microsoft Power BI Desktop &nbsp;•&nbsp; `Starbucks_Dashboard.pbix`
 
-### 🚀 Steps
+1. 📂 Open `Starbucks_Dashboard.pbix` in **Power BI Desktop**.
+2. 🔄 If prompted, update the data source path to the `Dataset` folder and click **Refresh**.
+3. 📊 Start on **Store Performance Overview** to review the headline KPIs.
+4. 🎛️ Use slicers to filter by **City, Channel, Category, Temperature, Store, or Shift**.
+5. 🧭 Navigate between **Overview**, **Products**, and **Operations** using the page navigator.
+6. 🖱️ Click any bar, slice, or row to cross-filter visuals and compare segments.
 
-1. Open `Starbucks_Dashboard.pbix` in Power BI Desktop.
+<br>
 
-2. If prompted, point the data sources to the files in the `Dataset` folder and click **Refresh**.
+---
 
-3. Start on **Store Performance Overview** to review the main KPIs.
+<br>
 
-4. Use the slicers to filter by City, Channel, Customer Type, Category, Store, or Shift.
-
-5. Switch to **Product & Beverage Analytics** to explore category mix and waste.
-
-6. Switch to **Store Operations & Loyalty** to check service speed, CSAT, and rewards activity.
-
-7. Clear or change selections to compare different stores and time periods.
+<div align="center">
 
 ## 📁 Project Structure
 
-```
+</div>
+
+```text
 📦 Starbucks_Dashboard
 │
 ├── 📊 Starbucks_Dashboard.pbix
 ├── 📄 README.md
 ├── 📁 Assets
+│   └── 🖼️ Logo.png
 ├── 📁 Dataset
 └── 📁 Output
-    ├── Page - 1.png
-    ├── Page - 2.png
-    └── Page - 3.png
-
+    ├── 🖼️ Page - 1.png
+    ├── 🖼️ Page - 2.png
+    └── 🖼️ Page - 3.png
 ```
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
 
 ## 🧠 Skills Demonstrated
 
-* 📊 Power BI dashboard development
+<br>
 
-* 🧹 Data cleaning and transformation (Power Query)
+`Power BI Design` &nbsp; `DAX Measures` &nbsp; `Power Query` &nbsp; `Star Schema Modeling` &nbsp; `KPI Framework` &nbsp; `Retail Analytics` &nbsp; `Operations & CSAT` &nbsp; `Loyalty Analysis`
 
-* 🧩 Star schema data modeling and relationships
+</div>
 
-* 🧮 DAX measures and KPI framework design
+<br>
 
-* ☕ Retail and store performance analysis
+---
 
-* 🥤 Product mix, margin, and waste analysis
+<br>
 
-* ⏱️ Operations speed and CSAT tracking
-
-* 🎁 Customer loyalty and shift analysis
-
-* 🎛️ Slicers and interactive navigation
-
-* 🎨 Branded dashboard design and layout
+<div align="center">
 
 ## 👨‍💻 Author
 
 ### 🌟 Ayush Donga
 
-**B.Sc IT Student | Aspiring Data Analyst & AI/ML Engineer 🤖**
+**B.Sc IT Student &nbsp;|&nbsp; Aspiring Data Analyst & AI/ML Engineer 🤖**
 
-`📊 Power BI` · `🗄️ SQL` · `📗 Excel` · `🐍 Python` · `📈 Data Analytics`
+`📊 Power BI` &nbsp;·&nbsp; `🗄️ SQL` &nbsp;·&nbsp; `📗 Excel` &nbsp;·&nbsp; `🐍 Python` &nbsp;·&nbsp; `📈 Data Analytics`
 
-**Project File:** `Starbucks_Dashboard.pbix`
+<br>
 
 ### ☕ Turn store data into smarter business decisions. 🚀
 
-**💰 Sales • 🥤 Products • ⏱️ Operations • 🎁 Loyalty**
+**💰 Sales &nbsp;•&nbsp; 🥤 Products &nbsp;•&nbsp; ⏱️ Operations &nbsp;•&nbsp; 🎁 Loyalty**
+
+<br>
+
+<a href="#top">⬆️ Back to top</a>
+
+</div>
