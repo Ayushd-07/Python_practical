@@ -1,151 +1,220 @@
 <div align="center">
 
-<img src="files\Assets\Logo.png" alt="SkyRoutes Airlines Logo" width="120">
+<img src="Assets/Logo.png" alt="Starbucks Logo" width="120">
 
-# SkyRoutes Airlines
+# ☕ Starbucks Store Performance Dashboard
 
-## Route Profitability Analysis & Dashboard
+### 📊 Sales &nbsp;•&nbsp; 🥤 Products &nbsp;•&nbsp; ⏱️ Operations &nbsp;•&nbsp; 🎁 Loyalty
 
-*Flight Operations and Revenue Analytics · January – December 2026*
-
-<br>
-
-![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-Analysis-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Flights](https://img.shields.io/badge/Flights_Analysed-360-1F3A8A?style=flat-square)
-![Routes](https://img.shields.io/badge/Routes-15-0078D4?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Completed-2E7D32?style=flat-square)
+**An end-to-end Business Intelligence report that turns store data into clear, confident decisions.**
 
 <br>
 
-**Flight Data → SQL Analysis → Route KPIs → Better Route Decisions**
+<img src="https://img.shields.io/badge/POWER_BI-Interactive_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+<img src="https://img.shields.io/badge/DAX-Measures-00704A?style=for-the-badge">
+<img src="https://img.shields.io/badge/DATA_MODEL-Star_Schema-1E3932?style=for-the-badge">
+<img src="https://img.shields.io/badge/REPORT-3_Pages-0078D4?style=for-the-badge">
+
+<br><br>
+
+`☕ Store Data` ➜ `🧩 Data Model` ➜ `🧮 DAX KPIs` ➜ `📈 Visual Insights` ➜ `💡 Business Decisions`
 
 </div>
 
+<br>
+
+## 🧭 Table of Contents
+
+| | | |
+|---|---|---|
+| [✨ Executive Summary](#-executive-summary) | [🎯 Business Objectives](#-business-objectives) | [🖼️ Dashboard Preview](#️-dashboard-preview) |
+| [📌 KPI Framework](#-kpi-framework) | [💡 Findings & Recommendations](#-key-findings--recommendations) | [🗃️ Data Model](#️-data-model) |
+| [🔬 Methodology](#-methodology) | [🎛️ Interactivity & Design](#️-interactivity--design) | [🛠️ Tools](#️-tools--technologies) |
+| [▶️ How to Use](#️-how-to-use) | [📁 Project Structure](#-project-structure) | [👨‍💻 Author](#-author) |
+
 ---
 
-## ✨ Project Overview
+## ✨ Executive Summary
 
-The **SkyRoutes Route Profitability Dashboard** is a data analytics project that studies **360 flights from January to December 2026** across 15 domestic and international routes. Flight data is loaded into **MySQL**, analysed with SQL queries, and then presented in an interactive **Power BI** dashboard so airline managers can quickly see which routes earn money, which lose it, and why.
+This project delivers a **three-page Power BI report** that brings store sales, product performance, service speed, and loyalty behaviour into one decision-support tool. It shows **where revenue comes from, what drives margin, where cost leaks, and how well stores serve customers.**
 
-The project is organized into three parts:
+<div align="center">
 
-- 🗄️ **SQL Analysis:** Seven business queries covering route frequency, profit, occupancy, monthly trend, domestic vs international and revenue per minute.
-- 📊 **Power BI Dashboard:** One interactive page with KPI cards, charts, a route map and filters.
-- 📝 **Insights File:** A short written summary of the main findings.
+| 💰 Revenue | 📈 Gross Margin | 🏙️ Top Store | 📱 Top Channel |
+|:---:|:---:|:---:|:---:|
+| **$186,130** | **69.2%** | **Seattle**<br>26.7% of revenue | **Mobile App**<br>39.9% of sales |
 
-> 💡 **Main Power BI File:** `RouteProfitDashboard.pbix`
+| ☕ Top Category | 🎁 Rewards Members | ⭐ CSAT Rating | 🥐 Food Attachment |
+|:---:|:---:|:---:|:---:|
+| **Espresso**<br>61.7% of revenue | **65.0%**<br>of all orders | **4.7 / 5** | **18.0%**<br>upsell opportunity |
+
+</div>
+
+> [!IMPORTANT]
+> The analysis highlights three improvement areas: **low food attachment (18.0%)**, **waste at 20.7% of COGS**, and **service times above target** for both drive-thru and walk-in.
+
+> 💡 **Main Power BI file:** `Starbucks_Dashboard.pbix`
+
+---
+
+## 🎯 Business Objectives
+
+| # | Focus | Question the dashboard answers |
+|:---:|---|---|
+| 1️⃣ | 📊 **Performance** | How much revenue and profit do stores, cities, and order channels generate over time? |
+| 2️⃣ | 🥤 **Product Mix** | Which categories and products drive sales and margin, and how do hot and iced items compare? |
+| 3️⃣ | 🗑️ **Cost Control** | How much inventory is wasted, and which product groups contribute most? |
+| 4️⃣ | ⏱️ **Service Quality** | Are drive-thru and walk-in orders served within target time, and how satisfied are customers? |
+| 5️⃣ | 🎁 **Loyalty** | How much of the business comes from rewards members, and how active are they? |
 
 ---
 
 ## 🖼️ Dashboard Preview
 
+### 📊 Page 1 &nbsp;|&nbsp; Store Performance Overview
+
 <p align="center">
-<img src="Output/Output.png" alt="SkyRoutes Route Profitability Dashboard" width="100%">
+<img src="Output/Page%20-%201.png" alt="Starbucks Store Performance Overview" width="100%">
 </p>
 
-A single-page view of route performance through KPI cards and interactive visuals.
+> 🎯 **Purpose:** Track overall sales performance across stores, cities, and order channels.
 
-**Key elements:**
-- 🔢 KPI cards for Total Flights, Revenue, Cost, Net Profit and Seats Sold
-- 📊 Bar chart for the Top 10 most profitable routes
-- 📈 Line chart for the monthly profit trend
-- 🗺️ Route map of origin airports
-- 🎯 Gauge for seat occupancy (seats sold vs available)
-- 📉 Stacked column chart for cost vs revenue per route
-- 🎛️ Slicers for AircraftType, Month and RouteCode
-- 📝 Key Insights bar at the bottom
+- 🔢 **KPI cards:** Total Orders, Total Revenue, Total Gross Profit, Avg Order Value
+- 📊 **Charts:** Revenue by city, monthly revenue vs gross profit trend, revenue share by order channel
+- 📋 **Table:** City-level revenue, gross profit, and orders
+- 🎛️ **Filters:** Date, City, Customer Type, Order Channel
+
+<br>
+
+### 🥤 Page 2 &nbsp;|&nbsp; Product & Beverage Analytics
+
+<p align="center">
+<img src="Output/Page%20-%202.png" alt="Product and Beverage Analytics" width="100%">
+</p>
+
+> 🎯 **Purpose:** Identify what sells, what earns margin, and where waste occurs.
+
+- 🔢 **KPI cards:** Beverage Sales, Top Product, Food Attachment, Waste % of COGS
+- 📊 **Charts:** Revenue by subcategory, top products by orders, hot vs iced revenue split
+- 📋 **Table:** Product revenue and gross margin %
+- 🎛️ **Filters:** Category, Temperature, Size, Customer Type
+
+<br>
+
+### 🏪 Page 3 &nbsp;|&nbsp; Store Operations & Loyalty
+
+<p align="center">
+<img src="Output/Page%20-%203.png" alt="Store Operations and Loyalty" width="100%">
+</p>
+
+> 🎯 **Purpose:** Monitor service speed, customer satisfaction, and rewards activity.
+
+- ⏱️ **Service cards:** Drive-Thru (150s target) and Walk-In (90s target)
+- 🔢 **KPI cards:** CSAT Rating, Rewards Member Share, Peak Hourly Orders
+- 📊 **Charts:** Revenue by shift and city, loyalty stars earned vs redeemed by month
+- 📋 **Table:** Store revenue, CSAT, member %, and speed
+- 🎛️ **Filters:** Store, Shift, Loyalty Tier
 
 ---
 
-## 📌 Key Metrics & Analysis
+## 📌 KPI Framework
 
-| Metric / Visual | What it shows |
-|---|---|
-| ✈️ **Total Flights** | 360 flights operated in 2026 |
-| 💰 **Total Revenue** | ₹922.12M earned across all routes |
-| 💸 **Total Cost** | ₹867.57M spent on operations |
-| 📈 **Net Profit** | ₹54.55M (Revenue − Operational Cost) |
-| 💺 **Seats Sold** | 59,332 of 74,818 seats, an occupancy of 79.3% |
-| 🏆 **Top Routes** | BOM-DXB (₹44.15M) and BOM-SIN (₹32.39M) |
-| ⚠️ **Loss-making Routes** | BOM-LHR and MAA-CCU |
-| 📅 **Monthly Trend** | Peak in May (₹21.78M); losses in July, August and December |
+All KPIs are **DAX measures** stored in a dedicated `Measure Table`.
 
-*Interactive selections may change the displayed results.*
-
----
-
-## 🔍 SQL Analysis
-
-All queries are in [`SkyRoutesAnalysis.sql`](SkyRoutesAnalysis.sql).
-
-| # | Business Question | Key Result |
+| Area | Measure | Business meaning |
 |---|---|---|
-| 1 | Top 10 most frequent routes | **BOM-DEL** leads with 40 flights, then BOM-DXB and DEL-CCU (34 each) |
-| 2 | Average revenue, cost and profit per route | **BOM-SIN** has the highest average profit per flight (₹1.54M) |
-| 3 | Routes with negative average profit | **BOM-LHR** (−₹9.02M) and **MAA-CCU** (−₹0.19M) |
-| 4 | Seat occupancy % per route | Best: **BOM-DXB** (85.14%). Lowest: **BOM-LHR** (60.62%) and **MAA-CCU** (61.13%) |
-| 5 | Monthly profit trend | Peak in **May**; losses in Jul, Aug and Dec |
-| 6 | Domestic vs International profitability | Domestic ₹51.34M vs International ₹3.22M |
-| 7 | Revenue per minute by route | **DEL-LHR** is highest at ₹24,787/min |
-
-```sql
--- Routes where average profit is negative
-SELECT RouteCode,
-       AVG(Revenue - OperationalCost) AS avg_profit
-FROM flights
-GROUP BY RouteCode
-HAVING AVG(Revenue - OperationalCost) < 0;
-```
+| 🧾 Sales | `Total Orders` | Order volume in the current selection |
+| 💰 Sales | `Total Revenue` | Sales value across stores, channels, and products |
+| 🛒 Sales | `Avg Order Value` | Average revenue per order |
+| 📈 Profitability | `Total Gross Profit` | Revenue minus cost of goods sold |
+| 💹 Profitability | `Gross Margin %` | Gross profit as a share of revenue |
+| 🥤 Product | `Beverage Sales` | Revenue from beverage products |
+| 🏆 Product | `Top Product Name` | Best-selling product for the selection |
+| 🥐 Product | `Food Attachment` | Share of orders that include a food item |
+| 🗑️ Cost | `Waste % of COGS` | Wasted inventory as a share of cost of goods sold |
+| ⏱️ Operations | `Drive-Thru Service Time` / `Speed` | Average service time in seconds against target |
+| ⭐ Operations | `CSAT Rating` | Customer satisfaction score out of 5 |
+| 🚦 Operations | `Peak Hourly Orders` | Busiest hour by order volume |
+| 🎁 Loyalty | `Rewards Member Share` / `Member %` | Share of orders placed by loyalty members |
+| 🌟 Loyalty | `Loyalty Stars Earned` / `Redeemed` | Monthly loyalty activity |
 
 ---
 
-## 💡 Key Insights
+## 💡 Key Findings & Recommendations
 
-1. 💰 **Overall performance:** 360 flights earned ₹922.12M in revenue against ₹867.57M in cost, a net profit of **₹54.55M**.
-2. 🏆 **Best routes:** **BOM-DXB** and **BOM-SIN** are the most profitable overall, and BOM-SIN has the highest average profit per flight.
-3. ⚠️ **Loss-making routes:** **BOM-LHR** and **MAA-CCU** lose money, largely because of low seat occupancy (about 61%).
-4. 🛫 **High revenue, low profit:** **DEL-LHR** earns the most revenue per minute and has 83.50% occupancy, yet total profit is only ₹8.63M because widebody operating costs are very high.
-5. 🏠 **Domestic strength:** Domestic routes give **₹51.34M (94% of total profit)** from 233 flights, while 127 international flights give ₹3.22M.
-6. 📅 **Seasonality:** Profit peaks in **May** and **March**, while **July, August and December** are loss-making months.
+| Area | 🔍 Finding | ✅ Recommended Action |
+|---|---|---|
+| 🏙️ **Store concentration** | Seattle generates $49,615, or 26.7% of revenue. | Study what drives Seattle's results and test those practices in lower-performing stores. |
+| 📱 **Channel mix** | Mobile App is the largest channel at 39.9% of sales. | Invest in app promotions and the ordering experience, since it is already the main growth lever. |
+| ☕ **Product mix** | Espresso earns $114,844 (61.7%), and iced items are 54.9% of revenue. The top seller, Iced Brown Sugar Oatmilk Shaken Espresso, earns $34,269 (18.4%). | Protect availability of core espresso and iced items, and watch dependence on a single best seller. |
+| 🥐 **Upsell** | Food attachment is only 18.0%. | Introduce food and beverage bundles and prompt food add-ons at order time. |
+| 🗑️ **Waste** | Waste is 20.7% of COGS, with bakery the largest contributor at $6,101. | Adjust bakery preparation levels to demand and review end-of-day stock. |
+| ⏱️ **Service speed** | Drive-thru and walk-in times are both above target. | Review staffing in the Morning Peak, which drives 45.9% of revenue. |
+| 🎁 **Loyalty** | Rewards members place 65.0% of orders, and CSAT is 4.7 out of 5. | Keep investing in the rewards programme and use loyalty data to target offers. |
 
 ---
 
 ## 🗃️ Data Model
 
-The project uses one source file loaded into a MySQL table named `flights`:
+The report is built on a **star schema** with two fact tables, four dimension tables, and a dedicated measure table.
 
-| Column | Description |
-|---|---|
-| `FlightID` | Unique flight identifier |
-| `RouteCode` | Route in ORIGIN-DESTINATION format (e.g. BOM-DXB) |
-| `Origin` / `Destination` | Airport codes |
-| `FlightDate` | Date of the flight |
-| `FlightDurationMins` | Flight duration in minutes |
-| `AircraftType` | Aircraft used on the flight |
-| `SeatsAvailable` / `SeatsSold` | Seat capacity and seats sold |
-| `Revenue` | Revenue earned (₹) |
-| `OperationalCost` | Cost of operating the flight (₹) |
+| Table | Type | Role |
+|---|:---:|---|
+| `Fact_Sales` | ⭐ Fact | Orders, order channel, shift, service time (sec), and CSAT score |
+| `Fact_Waste_Inventory` | ⭐ Fact | Wasted inventory by product |
+| `Dim_Store` | 🔷 Dimension | Store name and city |
+| `Dim_Product` | 🔷 Dimension | Product, category, subcategory, size, and temperature |
+| `Dim_Customer` | 🔷 Dimension | Customer type and loyalty tier |
+| `Dim_Date` | 🔷 Dimension | Date and month attributes |
+| `Measure Table` | 🧮 Measures | All DAX measures used across the report |
 
-**Derived metric:** `Profit = Revenue − OperationalCost`
+Each dimension filters the fact tables through relationships, so every slicer and selection recalculates all measures consistently.
 
 ---
 
-## 🎛️ Filters & Interactivity
+## 🔬 Methodology
 
-- 🎛️ **Slicers** to filter by Aircraft Type, Month and Route Code.
-- 🖱️ **Cross-filtering:** select a route, month or bar to see how every other visual responds.
-- 🗺️ **Map and charts** update together with the selected filters.
+```mermaid
+flowchart LR
+    A["📥 Import<br>Power Query"] --> B["🧩 Model<br>Star Schema"]
+    B --> C["🧮 Measures<br>DAX"]
+    C --> D["📊 Visualize<br>3 Pages"]
+    D --> E["💡 Insights<br>Key Takeaways"]
+```
+
+1. 📥 **Data import:** Source CSV files were loaded into Power BI using Power Query.
+2. 🧩 **Data modelling:** Tables were organised into a star schema with defined relationships.
+3. 🧮 **Measure development:** KPIs were written as DAX measures and grouped in one `Measure Table`.
+4. 📊 **Report design:** Three pages were built around business questions, each with KPI cards, charts, a detail table, and filters.
+5. 💡 **Insight generation:** A Key Insights panel on every page ends each view with a clear takeaway.
 
 ---
 
-## 🎨 Dashboard Design
+## 🎛️ Interactivity & Design
 
-- 🔵 Dark navy header with the SkyRoutes logo
-- 🟦 Blue bars for revenue and profit, orange and red for cost
-- 🟢 Green line for the monthly trend
-- ⬜ Clean white visual containers on a light background
-- 🔢 Colour-coded KPI cards arranged for quick scanning
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🖱️ Interactivity
+
+- 🎛️ Slicers on every page, tailored to that page's analysis
+- 🧭 Page navigator for Overview, Products, and Operations
+- 🔗 Cross-filtering between charts, tables, and cards
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 Design
+
+- 🟢 Starbucks green accents on a warm cream background
+- ⬜ Clean white visual containers
+- 🔢 Consistent sidebar, filters, and KPI cards on all pages
+- 💡 Key Insights panel on each page
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -153,61 +222,42 @@ The project uses one source file loaded into a MySQL table named `flights`:
 
 | Tool | Purpose |
 |---|---|
-| **MySQL** | Table creation, data loading and business queries |
-| **Microsoft Power BI** | Dashboard development and data visualization |
-| **CSV File** | Source data (`AirlineRoutesData.csv`) |
+| 📊 **Microsoft Power BI** | Report development and visualization |
+| 🔄 **Power Query** | Data import and transformation |
+| 🧮 **DAX** | KPI and measure calculations |
+| 🧩 **Star Schema Modelling** | Efficient, consistent data model |
+| 📄 **CSV Files** | Source data |
 
 ---
 
 ## ▶️ How to Use
 
-### 💻 Requirements
+**💻 Requirements:** Microsoft Power BI Desktop and `Starbucks_Dashboard.pbix`
 
-- MySQL (with `local_infile` enabled)
-- Microsoft Power BI Desktop
-- `RouteProfitDashboard.pbix`
-
-### 🚀 Steps
-
-1. Open `SkyRoutesAnalysis.sql`, update the CSV file path in the `LOAD DATA LOCAL INFILE` line, and run the script in MySQL.
-2. Review the query results for each business question.
-3. Open `RouteProfitDashboard.pbix` in Power BI Desktop.
-4. If asked, point the data source to `files/AirlineRoutesData.csv` and click **Refresh**.
-5. Use the slicers to filter by Aircraft Type, Month or Route Code.
-6. Select any bar, point or route to compare different groups.
+1. 📂 Open `Starbucks_Dashboard.pbix` in Power BI Desktop.
+2. 🔄 If prompted, point the data sources to the files in the `Dataset` folder and click **Refresh**.
+3. 📊 Start on **Overview** to review the headline KPIs.
+4. 🎛️ Use the slicers to filter by city, channel, customer type, category, store, or shift.
+5. 🧭 Switch to **Products** and **Operations** with the page navigator.
+6. 🖱️ Select any bar, slice, or row to compare groups.
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-📦 Practical_Project
+📦 Starbucks dashboard
 │
-├── 📊 RouteProfitDashboard.pbix
-├── 🗄️ SkyRoutesAnalysis.sql
-├── 📝 RouteInsights.txt
+├── 📊 Starbucks_Dashboard.pbix
 ├── 📄 README.md
-├── 📁 files
-│   ├── AirlineRoutesData.csv
-│   └── 📁 Assets
-│       └── Logo.png
+├── 📁 Assets
+│   └── 🖼️ Logo.png
+├── 📁 Dataset
 └── 📁 Output
-    └── Output.png
+    ├── 🖼️ Page - 1.png
+    ├── 🖼️ Page - 2.png
+    └── 🖼️ Page - 3.png
 ```
-
----
-
-## 🧠 Skills Demonstrated
-
-- 🗄️ SQL querying (aggregation, grouping, CASE, date functions)
-- 📊 Power BI dashboard development
-- 🧩 Data loading and table design in MySQL
-- ✈️ Airline route and profitability analysis
-- 💺 Seat occupancy and revenue-per-minute analysis
-- 📅 Monthly trend analysis
-- 🎛️ Slicers and interactive reporting
-- 🎨 Dashboard design and layout
-- 💡 Communicating insights through visuals
 
 ---
 
@@ -217,20 +267,14 @@ The project uses one source file loaded into a MySQL table named `flights`:
 
 ### 🌟 Ayush Donga
 
-**B.Sc IT Student | Aspiring Data Analyst & AI/ML Engineer 🤖**
+**B.Sc IT Student &nbsp;|&nbsp; Aspiring Data Analyst & AI/ML Engineer 🤖**
 
-`🗄️ SQL` · `📊 Power BI` · `📈 Data Analytics` · `📗 Excel` · `🐍 Python`
+`📊 Power BI` &nbsp; `🗄️ SQL` &nbsp; `📗 Excel` &nbsp; `🐍 Python` &nbsp; `📈 Data Analytics`
 
-**Project File:** `RouteProfitDashboard.pbix`
+<br>
 
-</div>
+### ☕ Turn store data into smarter business decisions. 🚀
 
----
-
-<div align="center">
-
-### ✈️ Turn flight data into smarter route decisions. 🚀
-
-**💰 Revenue • 💸 Cost • 💺 Occupancy • 📅 Trends**
+**💰 Sales &nbsp;•&nbsp; 🥤 Products &nbsp;•&nbsp; ⏱️ Operations &nbsp;•&nbsp; 🎁 Loyalty**
 
 </div>
