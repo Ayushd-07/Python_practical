@@ -11,10 +11,13 @@
 <img src="https://img.shields.io/badge/REPORT-3_Pages-0078D4?style=for-the-badge">
 
 <br>
+
 **`☕ Store Data` ➜ `🧩 Data Model` ➜ `🧮 DAX KPIs` ➜ `📈 Visual Insights` ➜ `💡 Business Decisions`**
 
 </div>
+
 <br>
+
 ---
 
 ## ✨ Executive Summary
@@ -36,6 +39,7 @@ Instead of checking separate sheets, a manager can open one report, filter it by
 </div>
 
 <br>
+
 ---
 
 ## 🎯 Business Objectives
@@ -49,6 +53,7 @@ Instead of checking separate sheets, a manager can open one report, filter it by
 | 5️⃣ | 🎁 **Loyalty** | How much of the business comes from rewards members, and how active are they? |
 
 <br>
+
 ---
 
 ## ✨ Project Overview
@@ -64,6 +69,7 @@ The report is organized into three main pages:
 > 💡 **Main Power BI File:** `Starbucks_Dashboard.pbix`
 
 <br>
+
 ---
 
 ## 🖼️ Dashboard Preview
@@ -116,6 +122,7 @@ Monitors service speed against targets, customer satisfaction, and rewards activ
 - 🎛️ Slicers for Store, Shift, and Loyalty Tier
 
 <br>
+
 ---
 
 ## 📌 Key Metrics & Analysis
@@ -135,6 +142,7 @@ Monitors service speed against targets, customer satisfaction, and rewards activ
 *Interactive selections may change the displayed results.*
 
 <br>
+
 ---
 
 ## 🗃️ Data Model
@@ -154,6 +162,7 @@ The report is built on a **Star Schema** from six tables plus a centralized meas
 Tables are connected through relationships, so slicers and chart selections update every visual on the page.
 
 <br>
+
 ---
 
 ## 🎛️ Filters & Interactivity
@@ -174,6 +183,7 @@ Tables are connected through relationships, so slicers and chart selections upda
 - 🧭 Consistent layout across all three views
 
 <br>
+
 ---
 
 ## 🛠️ Tools & Technologies
@@ -187,6 +197,7 @@ Tables are connected through relationships, so slicers and chart selections upda
 | 📄 **CSV Files** | Source data |
 
 <br>
+
 ---
 
 ## ▶️ How to Use
@@ -201,8 +212,8 @@ Tables are connected through relationships, so slicers and chart selections upda
 6. 🖱️ Select any bar, slice, or row to compare groups.
 
 <br>
----
 
+---
 
 ## 📁 Project Structure
 
@@ -220,6 +231,7 @@ Tables are connected through relationships, so slicers and chart selections upda
 ```
 
 <br>
+
 ---
 
 ## 🧠 Skills Demonstrated
@@ -236,6 +248,7 @@ Tables are connected through relationships, so slicers and chart selections upda
 - 🎨 Dashboard design and layout
 
 <br>
+
 ---
 
 ## 👨‍💻 Author
