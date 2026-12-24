@@ -77,7 +77,7 @@ The report is organized into three main pages:
 ### 📊 Page 1: Store Performance Overview
 
 <p align="center">
-<img src="Output/Page%20-%201.png" alt="Starbucks Store Performance Overview" width="100%">
+<img src="Output/1.%20Overview.png" alt="Starbucks Store Performance Overview" width="100%">
 </p>
 
 A high-level view of overall sales performance across stores, cities, and order channels.
@@ -93,7 +93,7 @@ A high-level view of overall sales performance across stores, cities, and order 
 ### 🥤 Page 2: Product & Beverage Analytics
 
 <p align="center">
-<img src="Output/Page%20-%202.png" alt="Product and Beverage Analytics" width="100%">
+<img src="Output/Page%%202.png" alt="Product and Beverage Analytics" width="100%">
 </p>
 
 Focuses on what sells best, what earns margin, and where inventory waste occurs.
@@ -108,7 +108,7 @@ Focuses on what sells best, what earns margin, and where inventory waste occurs.
 ### 🏪 Page 3: Store Operations & Loyalty
 
 <p align="center">
-<img src="Output/Page%20-%203.png" alt="Store Operations and Loyalty" width="100%">
+<img src="Output/Page-%203.png" alt="Store Operations and Loyalty" width="100%">
 </p>
 
 Monitors service speed against targets, customer satisfaction, and rewards activity.
