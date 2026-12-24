@@ -2,7 +2,7 @@
 
 <img src="Assets/Logo.png" alt="Starbucks Logo" width="110">
 
-# ☕ Starbucks Store Performance Dashboard
+# Starbucks Store Performance Dashboard
 
 ### 📊 Sales • 🥤 Products • ⏱️ Operations • 🎁 Loyalty
 
@@ -12,7 +12,7 @@
 
 <br>
 
-**`☕ Store Data` ➜ `🧩 Data Model` ➜ `🧮 DAX KPIs` ➜ `📈 Visual Insights` ➜ `💡 Business Decisions`**
+`☕ Store Data` ➜ `🧩 Data Model` ➜ `🧮 DAX KPIs` ➜ `📈 Visual Insights` ➜ `💡 Business Decisions`
 
 </div>
 
