@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 <div align="center">
 
 <img src="Assets/Logo.png" alt="Starbucks Logo" width="120">
@@ -14,10 +16,20 @@
 <img src="https://img.shields.io/badge/DAX-Measures-00704A?style=for-the-badge">
 <img src="https://img.shields.io/badge/DATA_MODEL-Star_Schema-1E3932?style=for-the-badge">
 <img src="https://img.shields.io/badge/REPORT-3_Pages-0078D4?style=for-the-badge">
+<img src="https://img.shields.io/badge/STATUS-Completed-2E7D32?style=for-the-badge">
 
 <br><br>
 
 `☕ Store Data` ➜ `🧩 Data Model` ➜ `🧮 DAX KPIs` ➜ `📈 Visual Insights` ➜ `💡 Business Decisions`
+
+<br>
+
+[**✨ Summary**](#-executive-summary) &nbsp;•&nbsp;
+[**🖼️ Dashboard**](#️-dashboard-preview) &nbsp;•&nbsp;
+[**📌 KPIs**](#-kpi-framework) &nbsp;•&nbsp;
+[**💡 Insights**](#-key-findings--recommendations) &nbsp;•&nbsp;
+[**🗃️ Data Model**](#️-data-model) &nbsp;•&nbsp;
+[**▶️ How to Use**](#️-how-to-use)
 
 </div>
 
@@ -27,16 +39,19 @@
 
 | | | |
 |---|---|---|
-| [✨ Executive Summary](#-executive-summary) | [🎯 Business Objectives](#-business-objectives) | [🖼️ Dashboard Preview](#️-dashboard-preview) |
-| [📌 KPI Framework](#-kpi-framework) | [💡 Findings & Recommendations](#-key-findings--recommendations) | [🗃️ Data Model](#️-data-model) |
-| [🔬 Methodology](#-methodology) | [🎛️ Interactivity & Design](#️-interactivity--design) | [🛠️ Tools](#️-tools--technologies) |
-| [▶️ How to Use](#️-how-to-use) | [📁 Project Structure](#-project-structure) | [👨‍💻 Author](#-author) |
+| [✨ Executive Summary](#-executive-summary) | [🎯 Business Objectives](#-business-objectives) | [🗺️ Dashboard at a Glance](#️-dashboard-at-a-glance) |
+| [🖼️ Dashboard Preview](#️-dashboard-preview) | [📌 KPI Framework](#-kpi-framework) | [💡 Findings & Recommendations](#-key-findings--recommendations) |
+| [🗃️ Data Model](#️-data-model) | [🔬 Methodology](#-methodology) | [🎛️ Interactivity & Design](#️-interactivity--design) |
+| [🛠️ Tools](#️-tools--technologies) | [▶️ How to Use](#️-how-to-use) | [📁 Project Structure](#-project-structure) |
+| [🧠 Skills Demonstrated](#-skills-demonstrated) | [👨‍💻 Author](#-author) | |
 
 ---
 
 ## ✨ Executive Summary
 
 This project delivers a **three-page Power BI report** that brings store sales, product performance, service speed, and loyalty behaviour into one decision-support tool. It shows **where revenue comes from, what drives margin, where cost leaks, and how well stores serve customers.**
+
+Instead of checking separate sheets, a manager can open one report, filter it by city, channel, product, store, or shift, and see the effect on every KPI at once.
 
 <div align="center">
 
@@ -55,6 +70,8 @@ This project delivers a **three-page Power BI report** that brings store sales, 
 
 > 💡 **Main Power BI file:** `Starbucks_Dashboard.pbix`
 
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
 ---
 
 ## 🎯 Business Objectives
@@ -69,7 +86,22 @@ This project delivers a **three-page Power BI report** that brings store sales, 
 
 ---
 
+## 🗺️ Dashboard at a Glance
+
+| | 📊 Overview | 🥤 Products | 🏪 Operations |
+|---|---|---|---|
+| **🎯 Focus** | Revenue, profit, stores, channels | Categories, beverages, waste | Service time, CSAT, loyalty |
+| **🔢 KPI cards** | 4 | 4 | 5 |
+| **📈 Main charts** | City, monthly trend, channel split | Subcategory, top products, hot vs iced | Shift by city, stars earned vs redeemed |
+| **📋 Detail table** | City table | Product table | Store table |
+| **🎛️ Filters** | Date, City, Customer Type, Channel | Category, Temperature, Size, Customer Type | Store, Shift, Loyalty Tier |
+| **❓ Key question** | How is the business performing? | What sells and where is money lost? | How well do stores serve customers? |
+
+---
+
 ## 🖼️ Dashboard Preview
+
+> 👇 Click a section below to expand its details. The screenshots are always visible.
 
 ### 📊 Page 1 &nbsp;|&nbsp; Store Performance Overview
 
@@ -79,10 +111,23 @@ This project delivers a **three-page Power BI report** that brings store sales, 
 
 > 🎯 **Purpose:** Track overall sales performance across stores, cities, and order channels.
 
+<details>
+<summary><b>🔎 View page elements & insights</b></summary>
+<br>
+
 - 🔢 **KPI cards:** Total Orders, Total Revenue, Total Gross Profit, Avg Order Value
 - 📊 **Charts:** Revenue by city, monthly revenue vs gross profit trend, revenue share by order channel
 - 📋 **Table:** City-level revenue, gross profit, and orders
 - 🎛️ **Filters:** Date, City, Customer Type, Order Channel
+
+**💡 Page insights**
+
+- 🏙️ **Seattle** is the top store with $49,615 in revenue (26.7%).
+- 📱 **Mobile App** leads all order channels with 39.9% of sales.
+- 🥇 **Iced Brown Sugar Oatmilk Shaken Espresso** is the best seller at $34,269 (18.4%).
+- 💹 Gross margin is a healthy **69.2%** on $186,130 in revenue.
+
+</details>
 
 <br>
 
@@ -94,10 +139,23 @@ This project delivers a **three-page Power BI report** that brings store sales, 
 
 > 🎯 **Purpose:** Identify what sells, what earns margin, and where waste occurs.
 
+<details>
+<summary><b>🔎 View page elements & insights</b></summary>
+<br>
+
 - 🔢 **KPI cards:** Beverage Sales, Top Product, Food Attachment, Waste % of COGS
 - 📊 **Charts:** Revenue by subcategory, top products by orders, hot vs iced revenue split
 - 📋 **Table:** Product revenue and gross margin %
 - 🎛️ **Filters:** Category, Temperature, Size, Customer Type
+
+**💡 Page insights**
+
+- ☕ **Espresso** is the top category with $114,844 (61.7%).
+- 🧊 **Iced items** bring in 54.9% of total revenue.
+- 🥐 **Food attachment** is only 18.0%, so there is room to upsell.
+- 🗑️ **Waste** is 20.7% of COGS, and bakery leads at $6,101.
+
+</details>
 
 <br>
 
@@ -109,17 +167,32 @@ This project delivers a **three-page Power BI report** that brings store sales, 
 
 > 🎯 **Purpose:** Monitor service speed, customer satisfaction, and rewards activity.
 
+<details>
+<summary><b>🔎 View page elements & insights</b></summary>
+<br>
+
 - ⏱️ **Service cards:** Drive-Thru (150s target) and Walk-In (90s target)
 - 🔢 **KPI cards:** CSAT Rating, Rewards Member Share, Peak Hourly Orders
 - 📊 **Charts:** Revenue by shift and city, loyalty stars earned vs redeemed by month
 - 📋 **Table:** Store revenue, CSAT, member %, and speed
 - 🎛️ **Filters:** Store, Shift, Loyalty Tier
 
+**💡 Page insights**
+
+- ⏱️ Service time is over target for **both** drive-thru and walk-in.
+- 🌅 **Morning Peak** drives 45.9% of revenue.
+- 🎁 **Rewards members** place 65.0% of all orders.
+- ⭐ **CSAT** is strong at 4.7 out of 5.
+
+</details>
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
 ---
 
 ## 📌 KPI Framework
 
-All KPIs are **DAX measures** stored in a dedicated `Measure Table`.
+All KPIs are **DAX measures** stored in a dedicated `Measure Table`, so they can be reused on any page and stay consistent.
 
 | Area | Measure | Business meaning |
 |---|---|---|
@@ -138,6 +211,8 @@ All KPIs are **DAX measures** stored in a dedicated `Measure Table`.
 | 🎁 Loyalty | `Rewards Member Share` / `Member %` | Share of orders placed by loyalty members |
 | 🌟 Loyalty | `Loyalty Stars Earned` / `Redeemed` | Monthly loyalty activity |
 
+*Interactive selections may change the displayed results.*
+
 ---
 
 ## 💡 Key Findings & Recommendations
@@ -151,6 +226,8 @@ All KPIs are **DAX measures** stored in a dedicated `Measure Table`.
 | 🗑️ **Waste** | Waste is 20.7% of COGS, with bakery the largest contributor at $6,101. | Adjust bakery preparation levels to demand and review end-of-day stock. |
 | ⏱️ **Service speed** | Drive-thru and walk-in times are both above target. | Review staffing in the Morning Peak, which drives 45.9% of revenue. |
 | 🎁 **Loyalty** | Rewards members place 65.0% of orders, and CSAT is 4.7 out of 5. | Keep investing in the rewards programme and use loyalty data to target offers. |
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 ---
 
@@ -170,6 +247,20 @@ The report is built on a **star schema** with two fact tables, four dimension ta
 
 Each dimension filters the fact tables through relationships, so every slicer and selection recalculates all measures consistently.
 
+<details>
+<summary><b>📖 Fields used in the report (click to expand)</b></summary>
+<br>
+
+| Table | Fields used |
+|---|---|
+| `Dim_Store` | `Store_Name`, `City` |
+| `Dim_Product` | `Product_Name`, `Category`, `Subcategory`, `Size`, `Temperature` |
+| `Dim_Customer` | `Customer_Type`, `Loyalty_Tier` |
+| `Dim_Date` | `Date`, `Month_Name` |
+| `Fact_Sales` | `Order_Channel`, `Shift`, `Service_Time_Sec`, `CSAT_Score` |
+
+</details>
+
 ---
 
 ## 🔬 Methodology
@@ -182,11 +273,17 @@ flowchart LR
     D --> E["💡 Insights<br>Key Takeaways"]
 ```
 
+<details>
+<summary><b>📋 View the steps in detail</b></summary>
+<br>
+
 1. 📥 **Data import:** Source CSV files were loaded into Power BI using Power Query.
 2. 🧩 **Data modelling:** Tables were organised into a star schema with defined relationships.
 3. 🧮 **Measure development:** KPIs were written as DAX measures and grouped in one `Measure Table`.
 4. 📊 **Report design:** Three pages were built around business questions, each with KPI cards, charts, a detail table, and filters.
 5. 💡 **Insight generation:** A Key Insights panel on every page ends each view with a clear takeaway.
+
+</details>
 
 ---
 
@@ -201,6 +298,7 @@ flowchart LR
 - 🎛️ Slicers on every page, tailored to that page's analysis
 - 🧭 Page navigator for Overview, Products, and Operations
 - 🔗 Cross-filtering between charts, tables, and cards
+- 📋 Detail tables that update with every filter
 
 </td>
 <td width="50%" valign="top">
@@ -209,6 +307,7 @@ flowchart LR
 
 - 🟢 Starbucks green accents on a warm cream background
 - ⬜ Clean white visual containers
+- ☕ Coffee and bean imagery for a branded look
 - 🔢 Consistent sidebar, filters, and KPI cards on all pages
 - 💡 Key Insights panel on each page
 
@@ -241,6 +340,19 @@ flowchart LR
 5. 🧭 Switch to **Products** and **Operations** with the page navigator.
 6. 🖱️ Select any bar, slice, or row to compare groups.
 
+<details>
+<summary><b>💡 Tips for exploring the report</b></summary>
+<br>
+
+- 🏙️ Select a city on **Overview** to see how its revenue and orders compare with others.
+- 🧊 Use the **Temperature** slicer on **Products** to compare hot and iced performance.
+- 🌅 Use the **Shift** slicer on **Operations** to see how peak hours affect revenue and speed.
+- 🔁 Click a selected item again to clear the filter.
+
+</details>
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
 ---
 
 ## 📁 Project Structure
@@ -261,6 +373,17 @@ flowchart LR
 
 ---
 
+## 🧠 Skills Demonstrated
+
+| 📊 Reporting | 🧩 Modelling | 💡 Analysis |
+|---|---|---|
+| Power BI dashboard design | Star schema design | Retail and store performance |
+| Slicers and navigation | Table relationships | Product mix and margin |
+| Cross-filtering between visuals | DAX measures | Operations and CSAT |
+| Layout and visual design | Power Query import | Loyalty and waste analysis |
+
+---
+
 ## 👨‍💻 Author
 
 <div align="center">
@@ -276,5 +399,9 @@ flowchart LR
 ### ☕ Turn store data into smarter business decisions. 🚀
 
 **💰 Sales &nbsp;•&nbsp; 🥤 Products &nbsp;•&nbsp; ⏱️ Operations &nbsp;•&nbsp; 🎁 Loyalty**
+
+<br>
+
+<a href="#top">⬆️ Back to top</a>
 
 </div>
