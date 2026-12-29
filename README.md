@@ -83,16 +83,6 @@ End-to-end aviation BI project built on a structured **star-schema CSV dataset**
 
 **Tech & Deliverables:** `Power BI` `DAX` `Power Query` `Star Schema` `Executive PDF` `Presentation Deck`
 
-<p align="left">
-  <a href="https://github.com/Ayushd-07/AirIndia-Performance-CaseStudy">
-    <img src="https://img.shields.io/badge/VIEW%20CASE%20STUDY-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="View Case Study" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Ayushd-07/AirIndia-Performance-CaseStudy/tree/main">
-    <img src="https://img.shields.io/badge/BROWSE%20FILES-238636?style=for-the-badge&logo=files&logoColor=white" alt="Browse Files" />
-  </a>
-</p>
-
 ---
 
 ### 📈 Current Focus
