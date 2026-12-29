@@ -74,29 +74,49 @@ I am a **Data Analyst & BI Developer** based in **Surat, Gujarat, India**, focus
 
 ---
 
+<!-- ==================== FEATURED PROJECT (PROPER SHOWCASE) ==================== -->
 ### 🚀 Featured Project
 
 <table width="100%">
   <tr>
     <td width="100%" valign="top">
-      <h3>✈️ <a href="https://github.com/Ayushd-07/AirIndia-Performance-CaseStudy">Air India Operational Performance Case Study</a></h3>
+      <h2 align="left">✈️ <a href="https://github.com/Ayushd-07/AirIndia-Performance-CaseStudy">Air India Operational Performance Case Study</a></h2>
       <p>
-        End-to-end aviation analytics case study featuring a <b>3-page interactive Power BI dashboard</b>, star-schema CSV dataset, custom DAX measures, executive PDF report, and presentation deck.
+        An end-to-end aviation business intelligence project built on a structured <b>star-schema CSV dataset</b>, featuring a <b>3-page interactive Power BI dashboard</b>, custom <b>DAX measures</b>, an executive PDF report, and a strategic presentation deck.
       </p>
-      <ul>
-        <li><b>Overview:</b> Passenger revenue, cargo attachment, fuel & ops cost, hub city benchmarks.</li>
-        <li><b>Routes & Fleet:</b> Top routes, fleet utilization, revenue scaling (Delhi & Mumbai).</li>
-        <li><b>Operations & Loyalty:</b> Avg. turnaround time, peak hourly flights, CSAT rating, loyalty miles.</li>
-      </ul>
+      <table>
+        <tr>
+          <td width="33%" valign="top">
+            <b>📊 Page 1 — Overview</b><br/>
+            <sub>Passenger revenue, cargo attachment, fuel &amp; ops cost, and hub city performance benchmarks.</sub>
+          </td>
+          <td width="33%" valign="top">
+            <b>🛫 Page 2 — Routes &amp; Fleet</b><br/>
+            <sub>Top route profitability, fleet utilization, and revenue scaling across Delhi &amp; Mumbai hubs.</sub>
+          </td>
+          <td width="33%" valign="top">
+            <b>⏱️ Page 3 — Ops &amp; Loyalty</b><br/>
+            <sub>Avg. turnaround time, peak hourly flights, CSAT rating, and loyalty miles earned vs. redeemed.</sub>
+          </td>
+        </tr>
+      </table>
       <p>
-        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-        <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Star%20Schema-1f6feb?style=flat-square" />
-        <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" />
+        <b>Key Deliverables:</b> Star-Schema Data Model • Power Query ETL • Custom DAX • Executive PDF • 90-Day Roadmap Deck
       </p>
       <p>
-        <a href="https://github.com/Ayushd-07/AirIndia-Performance-CaseStudy"><b>🔗 View Repository</b></a> &nbsp;|&nbsp;
-        <a href="https://github.com/Ayushd-07/AirIndia-Performance-CaseStudy/tree/main"><b>📂 Browse Files</b></a>
+        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+        <img src="https://img.shields.io/badge/DAX-0078D4?style=for-the-badge" alt="DAX" />
+        <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Power Query" />
+        <img src="https://img.shields.io/badge/Star%20Schema-1f6feb?style=for-the-badge" alt="Star Schema" />
+      </p>
+      <p>
+        <a href="https://github.com/Ayushd-07/AirIndia-Performance-CaseStudy">
+          <img src="https://img.shields.io/badge/VIEW%20CASE%20STUDY-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="View Case Study" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/Ayushd-07/AirIndia-Performance-CaseStudy/tree/main">
+          <img src="https://img.shields.io/badge/BROWSE%20FILES-238636?style=for-the-badge&logo=files&logoColor=white" alt="Browse Files" />
+        </a>
       </p>
     </td>
   </tr>
@@ -104,31 +124,66 @@ I am a **Data Analyst & BI Developer** based in **Surat, Gujarat, India**, focus
 
 ---
 
-### 📈 Contribution Activity
+<!-- ==================== UPGRADED ACTIVITY & FOCUS ==================== -->
+### 📈 Focus & Project Pipeline
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ayushd-07&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayushd-07&theme=tokyo-night&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🎯 Current Focus</h4>
+      <ul>
+        <li>Building executive-ready <b>Power BI</b> dashboards</li>
+        <li>Refining <b>DAX</b> time-intelligence &amp; KPI models</li>
+        <li>Structuring clean <b>SQL</b> &amp; <b>Python (Pandas)</b> pipelines</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">⚡ Workflow Standard</h4>
+      <ul>
+        <li>Raw Data → Power Query ETL → Star Schema</li>
+        <li>Zero-clutter UI with dynamic slicers &amp; KPI cards</li>
+        <li>Clear business recommendations &amp; reporting decks</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🌐 Connect With Me
+<!-- ==================== UPGRADED CONNECT WITH ME ==================== -->
+### 🌐 Let's Connect & Collaborate
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayush-donga/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ayushdonga567@gmail.com">
-    <img src="https://img.shields.io/badge/ayushdonga567@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/Ayushd-07">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <b>Open to Data Analyst roles, BI dashboard projects, and analytics collaborations.</b>
 </p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="220">
+      <a href="https://www.linkedin.com/in/ayush-donga/" target="_blank">
+        <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="180" alt="LinkedIn" />
+      </a>
+      <br/>
+      <sub><b>ayush-donga</b></sub>
+    </td>
+    <td align="center" width="260">
+      <a href="mailto:ayushdonga567@gmail.com">
+        <img src="https://img.shields.io/badge/EMAIL%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" width="180" alt="Email" />
+      </a>
+      <br/>
+      <sub><b>ayushdonga567@gmail.com</b></sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/Ayushd-07" target="_blank">
+        <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" width="180" alt="GitHub" />
+      </a>
+      <br/>
+      <sub><b>@Ayushd-07</b></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <p align="center">
   <i>“Without data, you’re just another person with an opinion.” — W. Edwards Deming</i>
